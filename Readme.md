@@ -95,7 +95,7 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 
 | Repository | Merged PRs | Total PRs | Status | Links |
 | :--- | :---: | :---: | :---: | :--- |
-| **[HSF/phoenix](https://github.com/HSF/phoenix)** | **13** | 45 | ✅ Merged | [View Merged](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[HSF/phoenix](https://github.com/HSF/phoenix)** | **22** | 45 | ✅ Merged | [View Merged](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410) |
 | **[c2siorg/dataloom](https://github.com/c2siorg/dataloom)** | **7** | 9 | ✅ Merged | [View Merged](https://github.com/c2siorg/dataloom/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/c2siorg/dataloom/pulls?q=is%3Apr+author%3AAnbarasu2410) |
 | **[JuliaLang/julia](https://github.com/JuliaLang/julia)** | **3** | 31 | ✅ Merged | [View Merged](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410) |
 | **[dora-rs/dora](https://github.com/dora-rs/dora)** | **3** | 24 | ✅ Merged | [View Merged](https://github.com/dora-rs/dora/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/dora-rs/dora/pulls?q=is%3Apr+author%3AAnbarasu2410) |
