@@ -4,22 +4,22 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=220&section=header&text=Anbarasu%20S&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20Developer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=210&section=header&text=Anbarasu%20S&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/Anbarasu2410">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C6FF&center=true&vCenter=true&width=800&lines=Full+Stack+Developer+%F0%9F%9A%80;Backend+Engineer+%7C+Node.js+%7C+FastAPI;Open+Source+Contributor+%F0%9F%8C%8D;GenAI+Enthusiast+%F0%9F%A4%96;Building+Developer+Tools+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=760&lines=Full+Stack+%26+Backend+Developer+%F0%9F%9A%80;27%2B+Merged+Open-Source+PRs+%F0%9F%8C%8D;Node.js+%7C+FastAPI+%7C+Next.js+%7C+GenAI;Published+VS+Code+Extension+Author+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="mailto:anbuarasu2017@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://anbarasu-dev.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" />
 </a>
 <a href="https://www.linkedin.com/in/anbarasu24/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://anbarasu-fullstack.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="mailto:anbuarasu2017@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://github.com/Anbarasu2410">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -32,19 +32,19 @@
 ## 🧑‍💻 About Me
 
 ```yaml
-name:        Anbarasu S
-role:        Full Stack Developer
-location:    Madurai, Tamil Nadu, India
-company:     Spiritminetech
-focus:       Backend Engineering • Full Stack • GenAI • Open Source
-published:   VS Code Extension on Marketplace ✅
+name:         Anbarasu S
+role:         Full Stack & Backend Developer
+location:     Madurai, Tamil Nadu, India
+company:      Spiritminetech
+open_source:  172+ External PRs • 27 Merged PRs across 5+ Repos
+published:    VS Code Extension (BreakPoint) on Marketplace ✅
 ```
 
-- 🔭 Currently building **backend APIs & full-stack applications**
-- 🌱 Learning **Generative AI, RAG, and Agentic AI**
+- 🔭 Building **scalable backend APIs & full-stack web apps**
+- 🌍 Active **open-source contributor** — **27 merged PRs** across `HSF/phoenix`, `c2siorg/dataloom`, `JuliaLang/julia`, `dora-rs/dora`, and `dheerajjha/reviewer`
+- 🌱 Exploring **Generative AI, RAG & Agentic AI**
 - 💬 Ask me about **Node.js, FastAPI, Next.js, MongoDB, PostgreSQL**
-- 🎯 Open to **Backend / Full Stack / GenAI opportunities**
-- ⚡ Fun fact: I published a **VS Code extension** on the Marketplace!
+- 🎯 Open to **Backend / Full Stack / GenAI** opportunities
 
 ---
 
@@ -52,44 +52,30 @@ published:   VS Code Extension on Marketplace ✅
 
 <div align="center">
 
-### 🧠 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-### 🎨 Frontend & Mobile
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-
-### 📡 Real-Time
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-4353FF?style=for-the-badge&logo=websocket&logoColor=white)
-
-### 🤖 AI / GenAI
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-00C6FF?style=for-the-badge&logo=databricks&logoColor=white)
-
-### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-00C6FF?style=flat-square&logo=databricks&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 </div>
 
@@ -97,82 +83,76 @@ published:   VS Code Extension on Marketplace ✅
 
 ## 🌐 Open Source Contributions
 
-> *I contribute fixes and features to external open-source projects through issues, pull requests, code review, testing, and documentation.*
+<div align="center">
 
-### 🔥 `dheerajjha/reviewer`
+![External PRs](https://img.shields.io/badge/External_PRs-172-2575FC?style=for-the-badge&logo=github&logoColor=white)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs-27-00C853?style=for-the-badge&logo=git&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-22-6A11CB?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
-<a href="https://github.com/dheerajjha/reviewer">
-  <img src="https://img.shields.io/badge/Repo-dheerajjha%2Freviewer-00C6FF?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://github.com/dheerajjha/reviewer/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged">
-  <img src="https://img.shields.io/badge/PR-Merged%20✅-00FF88?style=for-the-badge&logo=git&logoColor=white" />
-</a>
+</div>
 
-**✨ Merged Feature:** [`feat: add keyboard navigation for reviews`](https://github.com/dheerajjha/reviewer/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged)
+### ✅ Merged Contributions
 
-- ⌨️ `j / k` navigation between files
-- 💬 `n / p` navigation between comments
-- 🎯 Keyboard shortcut handling
-- 🛡️ Protection against shortcuts firing while typing
-- 🎨 Keyboard-focused UI improvements
-- 🧪 Automated tests for shortcut behavior
+| Repository | Merged PRs | Total PRs | Status | Links |
+| :--- | :---: | :---: | :---: | :--- |
+| **[HSF/phoenix](https://github.com/HSF/phoenix)** | **13** | 45 | ✅ Merged | [View Merged](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[c2siorg/dataloom](https://github.com/c2siorg/dataloom)** | **7** | 9 | ✅ Merged | [View Merged](https://github.com/c2siorg/dataloom/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/c2siorg/dataloom/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[JuliaLang/julia](https://github.com/JuliaLang/julia)** | **3** | 31 | ✅ Merged | [View Merged](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[dora-rs/dora](https://github.com/dora-rs/dora)** | **3** | 24 | ✅ Merged | [View Merged](https://github.com/dora-rs/dora/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/dora-rs/dora/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[dheerajjha/reviewer](https://github.com/dheerajjha/reviewer)** | **1** | 1 | ✅ Merged | [View Merged](https://github.com/dheerajjha/reviewer/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) |
 
-**Status:** ✅ **Merged**
+> **Other active contributions:** [`c2siorg/tensormap`](https://github.com/c2siorg/tensormap/pulls?q=is%3Apr+author%3AAnbarasu2410) (30 PRs) · [`rust-lang/rust`](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3AAnbarasu2410) (9 PRs) · [`argoproj/argo-cd`](https://github.com/argoproj/argo-cd/pulls?q=is%3Apr+author%3AAnbarasu2410) (6 PRs) · [`cocotb/cocotb`](https://github.com/cocotb/cocotb/pulls?q=is%3Apr+author%3AAnbarasu2410) · [`ankidroid/Anki-Android`](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+author%3AAnbarasu2410) · [`llvm/llvm-project`](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3AAnbarasu2410)
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔗 Linkwise — WordPress Internal Linking Intelligence
+<a href="https://linkwise-app.vercel.app/">
+  <img src="https://img.shields.io/badge/Live_Demo-00C6FF?style=flat-square&logo=vercel&logoColor=black" />
+</a>
+
+`WordPress REST API` · `Next.js` · `AI` · `SEO`
+
+- Developed an internal linking intelligence platform for WordPress websites
+- Implemented contextual link suggestions, orphan page detection, and broken link monitoring
+- Integrated WordPress REST API for reviewing and applying internal links with approval and rollback
+
+</td>
+<td width="50%" valign="top">
 
 ### 🔷 BreakPoint — VS Code Extension
 <a href="https://marketplace.visualstudio.com/items?itemName=Anbarasu24.breakpoint">
-  <img src="https://img.shields.io/badge/VS%20Code%20Marketplace-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code_Marketplace-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
 </a>
 
 `TypeScript` · `VS Code APIs` · `File Hashing`
 
-Developer productivity extension for tracking working checkpoints and file changes directly inside VS Code.
+- Published developer productivity extension for tracking working checkpoints inside VS Code
+- File hashing for change detection & side-by-side Diff View
+- Integrated Activity Bar & Status Bar running fully locally
 
-| Feature | Status |
-|---------|--------|
-| Published on VS Code Marketplace | ✅ |
-| File hashing for change detection | ✅ |
-| Side-by-side Diff View | ✅ |
-| Activity Bar & Status Bar integration | ✅ |
-| Runs locally inside VS Code | ✅ |
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
----
-
-### 🔷 AI Codebase Assistant
-<a href="https://github.com/Anbarasu2410/CodeAssist-AI">
-  <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-`FastAPI` · `Next.js 14` · `TypeScript` · `MongoDB`
-
-AI-powered assistant for exploring and understanding GitHub repositories.
-
-<p>🔍 Repository analysis</p>
-<p>🧠 Semantic code search</p>
-<p>⚡ FastAPI backend + Next.js frontend</p>
-
----
-
-### 🔷 AI Meeting Assistant
-<a href="https://live-suggestion-ol3og9l5m-anbuarasu2017-gmailcoms-projects.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-00FF88?style=for-the-badge&logo=vercel&logoColor=black" />
+### 🎙️ AI Meeting Assistant
+<a href="https://live-suggestion.vercel.app/">
+  <img src="https://img.shields.io/badge/Live_Demo-00FF88?style=flat-square&logo=vercel&logoColor=black" />
 </a>
 
 `Next.js` · `TypeScript` · `Tailwind CSS`
 
-Real-time meeting transcription and interactive meeting assistant.
+Real-time meeting transcription and interactive meeting-based chat interface in a responsive Next.js frontend.
 
-<p>🎙️ Real-time transcription</p>
-<p>💬 Meeting-based chat interface</p>
-<p>📱 Responsive Next.js frontend</p>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -184,14 +164,12 @@ Real-time meeting transcription and interactive meeting assistant.
 
 ### 🏢 Software Developer
 **Spiritminetech**  
-📅 *Oct 2025 — Present*  
-📍 *Madurai / Remote*
+📅 *Oct 2025 — Present* · 📍 *Madurai / Remote*
 
 - Developed and maintained REST APIs for web applications
 - Implemented JWT-based authentication
-- Worked with MongoDB schema design and query optimization
-- Integrated frontend applications with backend APIs
-- Supported production application workflows
+- Designed MongoDB schemas & optimized queries
+- Integrated frontend apps with backend APIs & supported production workflows
 
 </td>
 <td width="50%" valign="top">
@@ -203,7 +181,7 @@ Real-time meeting transcription and interactive meeting assistant.
 - Developed reusable React.js frontend components
 - Built and integrated Spring Boot APIs
 - Implemented JWT authentication
-- Worked on frontend-backend feature integration
+- Delivered end-to-end frontend-backend features
 
 </td>
 </tr>
@@ -211,29 +189,15 @@ Real-time meeting transcription and interactive meeting assistant.
 
 ---
 
-## 🎓 Education
+## 🎓 Education & Certifications
 
 <div align="center">
 
-| 🎓 Degree | 🏫 Institution | 📊 Score |
-|-----------|----------------|----------|
-| **B.E. Computer Science and Engineering** | NPR College of Engineering and Technology | **CGPA: 7.7 / 10** |
-
-</div>
-
----
-
-## 📜 Certifications
-
-<div align="center">
-
-<a href="#">
-  <img src="https://img.shields.io/badge/Full%20Stack%20Generative%20%26%20Agentic%20AI%20with%20Python-Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white" />
-</a>
-<br/>
-<a href="#">
-  <img src="https://img.shields.io/badge/SQL%20Fundamentals-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" />
-</a>
+| Category | Details |
+| :--- | :--- |
+| 🎓 **Education** | **B.E. Computer Science and Engineering** — NPR College of Engineering and Technology (**CGPA: 7.7 / 10**) |
+| 📜 **Certification** | Full Stack Generative & Agentic AI with Python — **Udemy** |
+| 📜 **Certification** | SQL Fundamentals — **HackerRank** |
 
 </div>
 
@@ -249,35 +213,20 @@ Real-time meeting transcription and interactive meeting assistant.
 
 ---
 
-## 🎯 Currently Interested In
+## 📬 Let's Connect
 
 <div align="center">
 
-![Backend Engineering](https://img.shields.io/badge/Backend%20Engineering-00C6FF?style=for-the-badge&labelColor=0D1117)
-![Full Stack Development](https://img.shields.io/badge/Full%20Stack%20Development-6A11CB?style=for-the-badge&labelColor=0D1117)
-![Node.js/FastAPI](https://img.shields.io/badge/Node.js%20%2F%20FastAPI-339933?style=for-the-badge&labelColor=0D1117)
-![Developer Tools](https://img.shields.io/badge/Developer%20Tools-FF6C37?style=for-the-badge&labelColor=0D1117)
-![Open Source](https://img.shields.io/badge/Open%20Source-181717?style=for-the-badge&labelColor=0D1117)
-![GenAI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&labelColor=0D1117)
+**Open to Backend, Full Stack, and GenAI opportunities**
 
-</div>
-
----
-
-## 📬 Contact
-
-<div align="center">
-
-### 💡 Open to **Backend, Full Stack, and GenAI** opportunities
-
+<a href="https://anbarasu-dev.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" />
+</a>
 <a href="https://www.linkedin.com/in/anbarasu24/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:anbuarasu2017@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://anbarasu-fullstack.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -286,4 +235,4 @@ Real-time meeting transcription and interactive meeting assistant.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2575fc,100:6a11cb&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2575fc,100:6a11cb&height=130&section=footer" width="100%"/>
