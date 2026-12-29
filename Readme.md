@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=210&section=header&text=Anbarasu%20S&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=200&section=header&text=Anbarasu%20S&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
 
 <!-- AUTO:TYPING_SVG:START -->
 <a href="https://github.com/Anbarasu2410">
@@ -14,18 +14,10 @@
 
 <br/>
 
-<a href="https://anbarasu-dev.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/anbarasu24/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:anbuarasu2017@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://github.com/Anbarasu2410">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<a href="https://anbarasu-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/anbarasu24/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:anbuarasu2017@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://github.com/Anbarasu2410"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
@@ -44,12 +36,10 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 ```
 <!-- AUTO:ABOUT_YAML:END -->
 
-- 🔭 Building **scalable backend APIs & full-stack web apps**
 <!-- AUTO:ABOUT_BULLET:START -->
 - 🌍 Active **open-source contributor** — **74 merged PRs** across `HSF/phoenix`, `c2siorg/tensormap`, `c2siorg/dataloom`, `JuliaLang/julia`, `dora-rs/dora`, and 1 more
 <!-- AUTO:ABOUT_BULLET:END -->
-- 🌱 Exploring **Generative AI, RAG & Agentic AI**
-- 💬 Ask me about **Node.js, FastAPI, Next.js, MongoDB, PostgreSQL**
+- 🚀 Building scalable web apps & AI tools with **JS, TS, Node.js, Next.js, MongoDB & Groq**
 - 🎯 Open to **Backend / Full Stack / GenAI** opportunities
 
 ---
@@ -58,30 +48,12 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-00C6FF?style=flat-square&logo=databricks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
 
 </div>
 
@@ -117,101 +89,27 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔗 Linkwise — Internal Linking Intelligence
-<a href="https://linkwise-app.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-00C6FF?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo" />
-</a>
-
-`WordPress REST API` · `Next.js` · `AI` · `SEO`
-
-- Built an internal linking intelligence platform for WordPress sites
-- Implemented contextual link suggestions, orphan page detection, and broken link monitoring
-- Integrated WordPress REST API to review and apply links with approval & rollback
-
-</td>
-<td width="50%" valign="top">
-
-### 🔷 BreakPoint — VS Code Extension
-<a href="https://marketplace.visualstudio.com/items?itemName=Anbarasu24.breakpoint">
-  <img src="https://img.shields.io/badge/VS_Code_Marketplace-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code Marketplace" />
-</a>
-
-`TypeScript` · `VS Code APIs` · `File Hashing`
-
-- Published developer productivity extension for tracking working checkpoints in VS Code
-- File hashing for change detection & side-by-side Diff View
-- Integrated Activity Bar & Status Bar running fully locally
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🎙️ AI Meeting Assistant
-<a href="https://live-suggestion.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-00FF88?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo" />
-</a>
-
-`Next.js` · `TypeScript` · `Tailwind CSS`
-
-Real-time meeting transcription and interactive meeting-based chat interface in a responsive Next.js frontend.
-
-</td>
-</tr>
-</table>
+| Project | Stack | Summary | Link |
+| :--- | :--- | :--- | :---: |
+| **Linkwise** | `Next.js` · `AI` · `REST API` | WordPress internal linking intelligence with suggestions, orphan detection & rollback. | [Live](https://linkwise-app.vercel.app/) |
+| **BreakPoint** | `TypeScript` · `VS Code API` | Published VS Code extension for local file checkpoints & side-by-side diffs. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=Anbarasu24.breakpoint) |
+| **AI Meeting Assistant** | `Next.js` · `TypeScript` | Real-time meeting transcription & interactive chat interface. | [Live](https://live-suggestion.vercel.app/) |
 
 ---
 
 ## 💼 Experience
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏢 Software Developer
-**Spiritminetech**  
-📅 *Oct 2025 — Present* · 📍 *Madurai / Remote*
-
-- Developed and maintained REST APIs for web applications
-- Implemented JWT-based authentication
-- Designed MongoDB schemas & optimized queries
-- Integrated frontend apps with backend APIs & supported production workflows
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 Full Stack Developer Intern
-**Cavin Infotech**  
-📅 *Jul 2024 — Sep 2024*
-
-- Developed reusable React.js frontend components
-- Built and integrated Spring Boot APIs
-- Implemented JWT authentication
-- Delivered end-to-end frontend-backend features
-
-</td>
-</tr>
-</table>
+- **Software Developer — Spiritminetech** *(Oct 2025 – Present)*: REST APIs, JWT auth, MongoDB schema & query optimization, frontend-backend integration.
+- **Full Stack Developer Intern — Cavin Infotech** *(Jul 2024 – Sep 2024)*: React components, Spring Boot APIs, JWT auth, end-to-end features.
 
 ---
 
 ## 🎓 Education & Certifications
 
-<div align="center">
-
-| Category | Details |
-| :--- | :--- |
-| 🎓 **Education** | **B.E. Computer Science and Engineering** — NPR College of Engineering and Technology (**CGPA: 7.7 / 10**) |
-| 📜 **Certification** | Full Stack Generative & Agentic AI with Python — **Udemy** |
-| 📜 **Certification** | SQL Fundamentals — **HackerRank** |
-
-</div>
+- **B.E. Computer Science & Engineering** — NPR College of Engineering and Technology *(CGPA: 7.7 / 10)*
+- **Full Stack Generative & Agentic AI** — Udemy · **SQL Fundamentals** — HackerRank
 
 ---
 
@@ -221,30 +119,10 @@ Real-time meeting transcription and interactive meeting-based chat interface in 
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anbarasu2410&theme=radical&hide_border=true&background=0D1117&stroke=00C6FF&ring=6A11CB&fire=FF6C37&currStreakLabel=00C6FF&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Streak" />
 
-</div>
-
----
-
-## 📬 Let's Connect
-
-<div align="center">
-
-**Open to Backend, Full Stack, and GenAI opportunities**
-
-<a href="https://anbarasu-dev.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/anbarasu24/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:anbuarasu2017@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
 <br/><br/>
 
-⭐️ **From [Anbarasu2410](https://github.com/Anbarasu2410)** — Thanks for visiting!
+⭐️ **From [Anbarasu2410](https://github.com/Anbarasu2410)** — Open to Backend, Full Stack & GenAI opportunities!
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2575fc,100:6a11cb&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2575fc,100:6a11cb&height=120&section=footer" width="100%"/>
