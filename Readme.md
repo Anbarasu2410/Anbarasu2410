@@ -6,23 +6,25 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=210&section=header&text=Anbarasu%20S&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Open%20Source%20Contributor&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
+<!-- AUTO:TYPING_SVG:START -->
 <a href="https://github.com/Anbarasu2410">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=760&lines=Full+Stack+%26+Backend+Developer+%F0%9F%9A%80;27%2B+Merged+Open-Source+PRs+%F0%9F%8C%8D;Node.js+%7C+FastAPI+%7C+Next.js+%7C+GenAI;Published+VS+Code+Extension+Author+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=760&lines=Full+Stack+%26+Backend+Developer+%F0%9F%9A%80;70%2B+Merged+Open-Source+PRs+%F0%9F%8C%8D;Node.js+%7C+FastAPI+%7C+Next.js+%7C+GenAI;Published+VS+Code+Extension+Author+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
 </a>
+<!-- AUTO:TYPING_SVG:END -->
 
 <br/>
 
 <a href="https://anbarasu-dev.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" />
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/anbarasu24/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:anbuarasu2017@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 <a href="https://github.com/Anbarasu2410">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 </div>
@@ -31,17 +33,21 @@
 
 ## 🧑‍💻 About Me
 
+<!-- AUTO:ABOUT_YAML:START -->
 ```yaml
 name:         Anbarasu S
 role:         Full Stack & Backend Developer
 location:     Madurai, Tamil Nadu, India
 company:      Spiritminetech
-open_source:  172+ External PRs • 27 Merged PRs across 5+ Repos
+open_source:  216 External PRs • 70 Merged PRs across 6 Repos
 published:    VS Code Extension (BreakPoint) on Marketplace ✅
 ```
+<!-- AUTO:ABOUT_YAML:END -->
 
 - 🔭 Building **scalable backend APIs & full-stack web apps**
-- 🌍 Active **open-source contributor** — **27 merged PRs** across `HSF/phoenix`, `c2siorg/dataloom`, `JuliaLang/julia`, `dora-rs/dora`, and `dheerajjha/reviewer`
+<!-- AUTO:ABOUT_BULLET:START -->
+- 🌍 Active **open-source contributor** — **70 merged PRs** across `HSF/phoenix`, `c2siorg/dataloom`, `JuliaLang/julia`, `c2siorg/tensormap`, `dora-rs/dora`, and 1 more
+<!-- AUTO:ABOUT_BULLET:END -->
 - 🌱 Exploring **Generative AI, RAG & Agentic AI**
 - 💬 Ask me about **Node.js, FastAPI, Next.js, MongoDB, PostgreSQL**
 - 🎯 Open to **Backend / Full Stack / GenAI** opportunities
@@ -83,11 +89,13 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 
 ## 🌐 Open Source Contributions
 
+<!-- AUTO:OSS_SECTION:START -->
 <div align="center">
 
-![External PRs](https://img.shields.io/badge/External_PRs-172-2575FC?style=for-the-badge&logo=github&logoColor=white)
-![Merged PRs](https://img.shields.io/badge/Merged_PRs-27-00C853?style=for-the-badge&logo=git&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-22-6A11CB?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+![External PRs](https://img.shields.io/badge/External_PRs-216-2575FC?style=for-the-badge&logo=github&logoColor=white)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs-70-00C853?style=for-the-badge&logo=git&logoColor=white)
+![Merged Repos](https://img.shields.io/badge/Merged_Repos-6-00A8E8?style=for-the-badge&logo=checkmarx&logoColor=white)
+![Total Repos](https://img.shields.io/badge/Total_Repos-22-6A11CB?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
 </div>
 
@@ -95,13 +103,17 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 
 | Repository | Merged PRs | Total PRs | Status | Links |
 | :--- | :---: | :---: | :---: | :--- |
-| **[HSF/phoenix](https://github.com/HSF/phoenix)** | **22** | 45 | ✅ Merged | [View Merged](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[HSF/phoenix](https://github.com/HSF/phoenix)** | **52** | 79 | ✅ Merged | [View Merged](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/HSF/phoenix/pulls?q=is%3Apr+author%3AAnbarasu2410) |
 | **[c2siorg/dataloom](https://github.com/c2siorg/dataloom)** | **7** | 9 | ✅ Merged | [View Merged](https://github.com/c2siorg/dataloom/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/c2siorg/dataloom/pulls?q=is%3Apr+author%3AAnbarasu2410) |
-| **[JuliaLang/julia](https://github.com/JuliaLang/julia)** | **3** | 31 | ✅ Merged | [View Merged](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[JuliaLang/julia](https://github.com/JuliaLang/julia)** | **4** | 31 | ✅ Merged | [View Merged](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/JuliaLang/julia/pulls?q=is%3Apr+author%3AAnbarasu2410) |
+| **[c2siorg/tensormap](https://github.com/c2siorg/tensormap)** | **3** | 40 | ✅ Merged | [View Merged](https://github.com/c2siorg/tensormap/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/c2siorg/tensormap/pulls?q=is%3Apr+author%3AAnbarasu2410) |
 | **[dora-rs/dora](https://github.com/dora-rs/dora)** | **3** | 24 | ✅ Merged | [View Merged](https://github.com/dora-rs/dora/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/dora-rs/dora/pulls?q=is%3Apr+author%3AAnbarasu2410) |
-| **[dheerajjha/reviewer](https://github.com/dheerajjha/reviewer)** | **1** | 1 | ✅ Merged | [View Merged](https://github.com/dheerajjha/reviewer/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) |
+| **[dheerajjha/reviewer](https://github.com/dheerajjha/reviewer)** | **1** | 1 | ✅ Merged | [View Merged](https://github.com/dheerajjha/reviewer/pulls?q=is%3Apr+author%3AAnbarasu2410+is%3Amerged) · [All PRs](https://github.com/dheerajjha/reviewer/pulls?q=is%3Apr+author%3AAnbarasu2410) |
 
-> **Other active contributions:** [`c2siorg/tensormap`](https://github.com/c2siorg/tensormap/pulls?q=is%3Apr+author%3AAnbarasu2410) (30 PRs) · [`rust-lang/rust`](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3AAnbarasu2410) (9 PRs) · [`argoproj/argo-cd`](https://github.com/argoproj/argo-cd/pulls?q=is%3Apr+author%3AAnbarasu2410) (6 PRs) · [`cocotb/cocotb`](https://github.com/cocotb/cocotb/pulls?q=is%3Apr+author%3AAnbarasu2410) · [`ankidroid/Anki-Android`](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+author%3AAnbarasu2410) · [`llvm/llvm-project`](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3AAnbarasu2410)
+> **Other active contributions:** [`rust-lang/rust`](https://github.com/rust-lang/rust/pulls?q=is%3Apr+author%3AAnbarasu2410) (9 PRs) · [`argoproj/argo-cd`](https://github.com/argoproj/argo-cd/pulls?q=is%3Apr+author%3AAnbarasu2410) (6 PRs) · [`cocotb/cocotb`](https://github.com/cocotb/cocotb/pulls?q=is%3Apr+author%3AAnbarasu2410) (2 PRs) · [`ankidroid/Anki-Android`](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+author%3AAnbarasu2410) (2 PRs) · [`joomla/joomla-cms`](https://github.com/joomla/joomla-cms/pulls?q=is%3Apr+author%3AAnbarasu2410) (2 PRs) · [`llvm/llvm-project`](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3AAnbarasu2410) (1 PR)
+
+<sub>*Last synced: 2026-12-29 09:42 UTC · Auto-updated every 6 hours via GitHub Actions*</sub>
+<!-- AUTO:OSS_SECTION:END -->
 
 ---
 
@@ -111,28 +123,28 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 <tr>
 <td width="50%" valign="top">
 
-### 🔗 Linkwise — WordPress Internal Linking Intelligence
+### 🔗 Linkwise — Internal Linking Intelligence
 <a href="https://linkwise-app.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-00C6FF?style=flat-square&logo=vercel&logoColor=black" />
+  <img src="https://img.shields.io/badge/Live_Demo-00C6FF?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo" />
 </a>
 
 `WordPress REST API` · `Next.js` · `AI` · `SEO`
 
-- Developed an internal linking intelligence platform for WordPress websites
+- Built an internal linking intelligence platform for WordPress sites
 - Implemented contextual link suggestions, orphan page detection, and broken link monitoring
-- Integrated WordPress REST API for reviewing and applying internal links with approval and rollback
+- Integrated WordPress REST API to review and apply links with approval & rollback
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔷 BreakPoint — VS Code Extension
 <a href="https://marketplace.visualstudio.com/items?itemName=Anbarasu24.breakpoint">
-  <img src="https://img.shields.io/badge/VS_Code_Marketplace-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code_Marketplace-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code Marketplace" />
 </a>
 
 `TypeScript` · `VS Code APIs` · `File Hashing`
 
-- Published developer productivity extension for tracking working checkpoints inside VS Code
+- Published developer productivity extension for tracking working checkpoints in VS Code
 - File hashing for change detection & side-by-side Diff View
 - Integrated Activity Bar & Status Bar running fully locally
 
@@ -143,7 +155,7 @@ published:    VS Code Extension (BreakPoint) on Marketplace ✅
 
 ### 🎙️ AI Meeting Assistant
 <a href="https://live-suggestion.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-00FF88?style=flat-square&logo=vercel&logoColor=black" />
+  <img src="https://img.shields.io/badge/Live_Demo-00FF88?style=flat-square&logo=vercel&logoColor=black" alt="Live Demo" />
 </a>
 
 `Next.js` · `TypeScript` · `Tailwind CSS`
@@ -220,13 +232,13 @@ Real-time meeting transcription and interactive meeting-based chat interface in 
 **Open to Backend, Full Stack, and GenAI opportunities**
 
 <a href="https://anbarasu-dev.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" />
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00C6FF" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/anbarasu24/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:anbuarasu2017@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
 <br/><br/>
